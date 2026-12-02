@@ -24,20 +24,20 @@ This repository collects n8n workflows I've built for real business problems. Ev
 | [Form → Google Sheets](workflows/lead-generation/form-to-google-sheets.json) | Webhook receives form leads → saves each one to Google Sheets → notifies the team on Telegram |
 | [Google Form → Telegram](workflows/lead-generation/google-form-to-telegram.json) | Google Form responses are logged to Google Sheets and sent as instant Telegram alerts |
 | [Telegram message alerts](workflows/lead-generation/telegram-message-alerts.json) | Watches an RSS feed and pushes every new item to Telegram as a formatted alert |
-| [Daily Reminder](workflows/lead-generation/Daily%20Reminder.json) | Scheduled trigger that sends a daily reminder message on Telegram |
+| [Daily Reminder](workflows/lead-generation/daily-reminder.json) | Scheduled trigger that sends a daily reminder message on Telegram |
 
 ### AI Messenger chatbots for Facebook pages — [`workflows/page-automations`](workflows/page-automations)
 
 | Workflow | What it does |
 |---|---|
-| [Ducon Construction bot](workflows/page-automations/ducon-construction-safe-upload.json) | AI agent that replies to Messenger customers of a construction-chemicals company — answers using business data from Google Sheets, with conversation memory (Alibaba Cloud LLM) |
-| [Elite Create bot](workflows/page-automations/elite-create-automation-safe-upload.json) | Gemini-powered AI agent for a business page — looks up Google Sheets data, keeps conversation memory and replies via the Meta Graph API |
+| [AI Messenger Sales Bot (Bangla)](workflows/page-automations/ai-messenger-sales-bot-bangla.json) | Bangla/Banglish sales assistant for a construction-chemicals business — answers from Google Sheets service data, collects leads one question at a time, logs bookings to Google Sheets, returns structured JSON (Alibaba Cloud Qwen LLM) |
+| [AI Messenger Support Bot (Gemini)](workflows/page-automations/ai-messenger-support-bot-gemini.json) | Gemini-powered support bot for a flooring business — answers pricing and service questions, saves booking requests to Google Sheets, keeps conversation memory and replies via the Meta Graph API |
 
 ## How to use
 
 1. Download any `.json` file from the `workflows` folder
 2. In n8n, open **Workflows → Import from File**
-3. Connect your own credentials (Google, Telegram, AI model) and add your Facebook page access token — no secrets are stored in these files
+3. Connect your own credentials (Google, Telegram, AI model), replace placeholders such as `YOUR_GOOGLE_SHEET_ID`, `YOUR_FACEBOOK_PAGE_ACCESS_TOKEN` and `{{COMPANY_NAME}}` in the AI prompts — all credentials and client details have been removed from these files
 4. Activate the workflow
 
 ## More of my work
