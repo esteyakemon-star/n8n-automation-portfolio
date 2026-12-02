@@ -4,7 +4,7 @@
     {
       "parameters": {
         "httpMethod": "POST",
-        "path": "YOUR_WEBHOOK_PATH",
+        "path": "google-form-to-telegram",
         "options": {}
       },
       "type": "n8n-nodes-base.webhook",
@@ -13,9 +13,9 @@
         -288,
         -96
       ],
-      "id": "9ddf2597-d3d4-4339-bac0-385a4293a923",
+      "id": "9df62494-39d5-41c2-a428-209f774f3e39",
       "name": "Webhook",
-      "webhookId": "YOUR_WEBHOOK_ID"
+      "webhookId": "52f44d1c-f4e4-4087-918a-1d09715c26dc"
     },
     {
       "parameters": {
@@ -24,7 +24,7 @@
           "__rl": true,
           "value": "YOUR_GOOGLE_SHEET_ID",
           "mode": "list",
-          "cachedResultName": "FORM OF GOOGLE",
+          "cachedResultName": "Your Google Sheet",
           "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit?usp=drivesdk"
         },
         "sheetName": {
@@ -132,14 +132,8 @@
         -80,
         -96
       ],
-      "id": "e32ee472-86bb-4e2d-9953-b5c2b44c4bd9",
-      "name": "Append row in sheet",
-      "credentials": {
-        "googleSheetsOAuth2Api": {
-          "id": "YOUR_GOOGLE_SHEETS_CREDENTIAL_ID",
-          "name": "Google Sheets account"
-        }
-      }
+      "id": "67ec48d2-9b03-4169-a7b4-c80b27775f8c",
+      "name": "Append row in sheet"
     },
     {
       "parameters": {
@@ -153,15 +147,9 @@
         128,
         -96
       ],
-      "id": "0cf47d8e-3f5d-4a84-a587-85431aa9c673",
+      "id": "0ddc4378-5bc4-4687-a0f8-7f2104956bdb",
       "name": "Send a text message",
-      "webhookId": "0841b34e-d70b-4a1b-87f5-8217fe0a7190",
-      "credentials": {
-        "telegramApi": {
-          "id": "YOUR_TELEGRAM_CREDENTIAL_ID",
-          "name": "Telegram account"
-        }
-      }
+      "webhookId": "04f1e20d-9c7d-45f9-88a4-ac1133eef413"
     }
   ],
   "pinData": {},
@@ -189,18 +177,15 @@
       ]
     }
   },
-  "active": true,
+  "active": false,
   "settings": {
     "executionOrder": "v1",
     "binaryMode": "separate",
     "availableInMCP": false
   },
-  "versionId": "0cc25eca-22f3-45c1-8898-1c538c3dbb65",
   "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "YOUR_N8N_INSTANCE_ID"
+    "templateCredsSetupCompleted": false
   },
   "nodeGroups": [],
-  "id": "SusQnMUA1y7rwWlF",
   "tags": []
 }

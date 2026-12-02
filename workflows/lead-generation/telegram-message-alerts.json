@@ -18,7 +18,7 @@
         -160,
         -112
       ],
-      "id": "050d7e9a-f374-4634-9234-f22e7ae23fb0",
+      "id": "7c41c2c0-2f4f-4d3d-88b6-671d092b111c",
       "name": "RSS Feed Trigger"
     },
     {
@@ -33,15 +33,9 @@
         48,
         -112
       ],
-      "id": "c2b8dd29-9864-455b-9e9d-11cd23e2b42f",
+      "id": "d349b3f2-41c1-44e4-b73c-1554be905a24",
       "name": "Send a text message",
-      "webhookId": "ca321055-213a-474a-99bb-4922ee6d960d",
-      "credentials": {
-        "telegramApi": {
-          "id": "YOUR_TELEGRAM_CREDENTIAL_ID",
-          "name": "Telegram account"
-        }
-      }
+      "webhookId": "defd5004-fabf-43a5-ad26-5d6217948319"
     }
   ],
   "pinData": {},
@@ -58,18 +52,15 @@
       ]
     }
   },
-  "active": true,
+  "active": false,
   "settings": {
     "executionOrder": "v1",
     "binaryMode": "separate",
     "availableInMCP": false
   },
-  "versionId": "dcef2a2a-b2d4-4cee-8349-89dc8a408cd7",
   "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "YOUR_N8N_INSTANCE_ID"
+    "templateCredsSetupCompleted": false
   },
   "nodeGroups": [],
-  "id": "OF6LnPIeuMUJkAkZ",
   "tags": []
 }

@@ -4,7 +4,7 @@
     {
       "parameters": {
         "httpMethod": "POST",
-        "path": "YOUR_WEBHOOK_PATH",
+        "path": "form-to-sheets",
         "options": {}
       },
       "type": "n8n-nodes-base.webhook",
@@ -13,9 +13,9 @@
         -304,
         -96
       ],
-      "id": "a996cfdb-9d79-43c5-afad-d24c94056da4",
+      "id": "94e34092-6fc2-49db-b0ee-38a63ee6accd",
       "name": "Webhook",
-      "webhookId": "YOUR_WEBHOOK_ID"
+      "webhookId": "ac0ff83a-99a1-4480-aa55-52649d96a67e"
     },
     {
       "parameters": {
@@ -24,7 +24,7 @@
           "__rl": true,
           "value": "YOUR_GOOGLE_SHEET_ID",
           "mode": "list",
-          "cachedResultName": "FORM OF GOOGLE",
+          "cachedResultName": "Your Google Sheet",
           "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit?usp=drivesdk"
         },
         "sheetName": {
@@ -140,14 +140,8 @@
         -112,
         -96
       ],
-      "id": "4a30fc6f-ed38-4f11-bf99-d1a42d435f00",
-      "name": "Append row in sheet",
-      "credentials": {
-        "googleSheetsOAuth2Api": {
-          "id": "YOUR_GOOGLE_SHEETS_CREDENTIAL_ID",
-          "name": "Google Sheets account"
-        }
-      }
+      "id": "5b18c981-3b8c-41cb-a37f-420f5e99822b",
+      "name": "Append row in sheet"
     },
     {
       "parameters": {
@@ -161,15 +155,9 @@
         160,
         -80
       ],
-      "id": "64204758-9fd8-4aac-be9d-931af962b756",
+      "id": "43e3ee26-19b5-46d1-87b6-832a0fc442be",
       "name": "Send a text message",
-      "webhookId": "c4407fd6-e297-409a-b0d9-e5bf8198bb10",
-      "credentials": {
-        "telegramApi": {
-          "id": "YOUR_TELEGRAM_CREDENTIAL_ID",
-          "name": "Telegram account"
-        }
-      }
+      "webhookId": "fc56b94b-f8e0-4388-bae5-77bb9b62ea21"
     }
   ],
   "pinData": {},
@@ -197,7 +185,7 @@
       ]
     }
   },
-  "active": true,
+  "active": false,
   "settings": {
     "executionOrder": "v1",
     "binaryMode": "separate",
@@ -205,12 +193,9 @@
     "timeSavedMode": "fixed",
     "callerPolicy": "workflowsFromSameOwner"
   },
-  "versionId": "e52ef9a8-c472-44df-a633-9c1110f9174e",
   "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "YOUR_N8N_INSTANCE_ID"
+    "templateCredsSetupCompleted": false
   },
   "nodeGroups": [],
-  "id": "HyCyrrXNJEHxK2Mn",
   "tags": []
 }
